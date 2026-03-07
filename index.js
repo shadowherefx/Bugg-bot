@@ -1,4 +1,4 @@
-⏳ Runtime calculator
+//⏳ Runtime calculator
 function runtime(seconds) {
   seconds = Number(seconds);
   const d = Math.floor(seconds / (3600 * 24));
